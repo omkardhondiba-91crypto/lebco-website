@@ -1,6 +1,8 @@
 import heroHardware from "@/assets/logo.png";
 import { productImages } from "@/data/product-images";
 
+export type SocialLink = { id: "youtube" | "facebook" | "instagram"; label: string; href: string };
+
 export const businessInfo = {
   company: "LEBCO",
   tagline: "Hardware Solutions for Modern Spaces",
@@ -17,6 +19,19 @@ export const businessInfo = {
   footerAddress:
     "Shop no. 02, BLDG no. 20, Hari Om APT PH-2, Ramchandra Nagar, Phoolpada Road, Vasai, Palghar, Vasai-Virar (East)",
   hours: "11:00 AM to 6:00 PM",
+  socialLinks: [
+    { id: "youtube", label: "YouTube", href: "https://www.youtube.com/@Lebcohardwaree" },
+    {
+      id: "facebook",
+      label: "Facebook",
+      href: "https://www.facebook.com/profile.php?id=61592113711585&mibextid=ZbWKwL",
+    },
+    {
+      id: "instagram",
+      label: "Instagram",
+      href: "https://www.instagram.com/lebcohardware?knvt=c3I4aHN1dnhpdnJt",
+    },
+  ] as SocialLink[],
 };
 
 export const heroImage = heroHardware;

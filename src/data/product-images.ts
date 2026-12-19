@@ -39,12 +39,9 @@ import img_3d_1_3d_1_hero_webp_640 from "@/assets/products/3d/3d-1-hero-640w.web
 import img_3d_1_3d_1_hero_avif_960 from "@/assets/products/3d/3d-1-hero-960w.avif";
 import img_3d_1_3d_1_hero_jpg_960 from "@/assets/products/3d/3d-1-hero-960w.jpg";
 import img_3d_1_3d_1_hero_webp_960 from "@/assets/products/3d/3d-1-hero-960w.webp";
-import img_3d_1_3d_1_hero_avif_1280 from "@/assets/products/3d/3d-1-hero-1280w.avif";
-import img_3d_1_3d_1_hero_jpg_1280 from "@/assets/products/3d/3d-1-hero-1280w.jpg";
-import img_3d_1_3d_1_hero_webp_1280 from "@/assets/products/3d/3d-1-hero-1280w.webp";
-import img_3d_1_3d_1_hero_avif_1536 from "@/assets/products/3d/3d-1-hero-1536w.avif";
-import img_3d_1_3d_1_hero_jpg_1536 from "@/assets/products/3d/3d-1-hero-1536w.jpg";
-import img_3d_1_3d_1_hero_webp_1536 from "@/assets/products/3d/3d-1-hero-1536w.webp";
+import img_3d_1_3d_1_hero_avif_1024 from "@/assets/products/3d/3d-1-hero-1024w.avif";
+import img_3d_1_3d_1_hero_jpg_1024 from "@/assets/products/3d/3d-1-hero-1024w.jpg";
+import img_3d_1_3d_1_hero_webp_1024 from "@/assets/products/3d/3d-1-hero-1024w.webp";
 
 import img_short_arm_1_short_arm_1_hero_avif_320 from "@/assets/products/short-arm/short-arm-1-hero-320w.avif";
 import img_short_arm_1_short_arm_1_hero_jpg_320 from "@/assets/products/short-arm/short-arm-1-hero-320w.jpg";
@@ -55,9 +52,15 @@ import img_short_arm_1_short_arm_1_hero_webp_480 from "@/assets/products/short-a
 import img_short_arm_1_short_arm_1_hero_avif_640 from "@/assets/products/short-arm/short-arm-1-hero-640w.avif";
 import img_short_arm_1_short_arm_1_hero_jpg_640 from "@/assets/products/short-arm/short-arm-1-hero-640w.jpg";
 import img_short_arm_1_short_arm_1_hero_webp_640 from "@/assets/products/short-arm/short-arm-1-hero-640w.webp";
-import img_short_arm_1_short_arm_1_hero_avif_900 from "@/assets/products/short-arm/short-arm-1-hero-900w.avif";
-import img_short_arm_1_short_arm_1_hero_jpg_900 from "@/assets/products/short-arm/short-arm-1-hero-900w.jpg";
-import img_short_arm_1_short_arm_1_hero_webp_900 from "@/assets/products/short-arm/short-arm-1-hero-900w.webp";
+import img_short_arm_1_short_arm_1_hero_avif_960 from "@/assets/products/short-arm/short-arm-1-hero-960w.avif";
+import img_short_arm_1_short_arm_1_hero_jpg_960 from "@/assets/products/short-arm/short-arm-1-hero-960w.jpg";
+import img_short_arm_1_short_arm_1_hero_webp_960 from "@/assets/products/short-arm/short-arm-1-hero-960w.webp";
+import img_short_arm_1_short_arm_1_hero_avif_1280 from "@/assets/products/short-arm/short-arm-1-hero-1280w.avif";
+import img_short_arm_1_short_arm_1_hero_jpg_1280 from "@/assets/products/short-arm/short-arm-1-hero-1280w.jpg";
+import img_short_arm_1_short_arm_1_hero_webp_1280 from "@/assets/products/short-arm/short-arm-1-hero-1280w.webp";
+import img_short_arm_1_short_arm_1_hero_avif_1600 from "@/assets/products/short-arm/short-arm-1-hero-1600w.avif";
+import img_short_arm_1_short_arm_1_hero_jpg_1600 from "@/assets/products/short-arm/short-arm-1-hero-1600w.jpg";
+import img_short_arm_1_short_arm_1_hero_webp_1600 from "@/assets/products/short-arm/short-arm-1-hero-1600w.webp";
 
 import img_channel_1_hero_avif_320 from "@/assets/products/channel/hero-320w.avif";
 import img_channel_1_hero_jpg_320 from "@/assets/products/channel/hero-320w.jpg";
@@ -423,25 +426,25 @@ export const productImages: Record<string, ResponsiveImage> = {
   },
   "3d": {
     src: img_3d_1_3d_1_hero_jpg_640,
-    viewerSrc: img_3d_1_3d_1_hero_webp_1536,
-    viewerSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1280} 1280w, ${img_3d_1_3d_1_hero_webp_1536} 1536w`,
-    avifSrcset: `${img_3d_1_3d_1_hero_avif_320} 320w, ${img_3d_1_3d_1_hero_avif_480} 480w, ${img_3d_1_3d_1_hero_avif_640} 640w, ${img_3d_1_3d_1_hero_avif_960} 960w, ${img_3d_1_3d_1_hero_avif_1280} 1280w, ${img_3d_1_3d_1_hero_avif_1536} 1536w`,
-    webpSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1280} 1280w, ${img_3d_1_3d_1_hero_webp_1536} 1536w`,
-    fallbackSrcset: `${img_3d_1_3d_1_hero_jpg_320} 320w, ${img_3d_1_3d_1_hero_jpg_480} 480w, ${img_3d_1_3d_1_hero_jpg_640} 640w, ${img_3d_1_3d_1_hero_jpg_960} 960w, ${img_3d_1_3d_1_hero_jpg_1280} 1280w, ${img_3d_1_3d_1_hero_jpg_1536} 1536w`,
-    placeholder: "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAATudpd8AfjGQEEAAA/vI0exH9fE+t27+9nTtZauon5u4l0esmSqQBZOyGUskhyS0Ut9a3j/WjFJmlpHP0t77sgFcDPeRW9p+yM+8I957sVzX9zYSt73R4pEcSKoAAAA==",
-    width: 1536,
-    height: 1024,
+    viewerSrc: img_3d_1_3d_1_hero_webp_1024,
+    viewerSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1024} 1024w`,
+    avifSrcset: `${img_3d_1_3d_1_hero_avif_320} 320w, ${img_3d_1_3d_1_hero_avif_480} 480w, ${img_3d_1_3d_1_hero_avif_640} 640w, ${img_3d_1_3d_1_hero_avif_960} 960w, ${img_3d_1_3d_1_hero_avif_1024} 1024w`,
+    webpSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1024} 1024w`,
+    fallbackSrcset: `${img_3d_1_3d_1_hero_jpg_320} 320w, ${img_3d_1_3d_1_hero_jpg_480} 480w, ${img_3d_1_3d_1_hero_jpg_640} 640w, ${img_3d_1_3d_1_hero_jpg_960} 960w, ${img_3d_1_3d_1_hero_jpg_1024} 1024w`,
+    placeholder: "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBQCdASoUAB4APu1kqU2ppaQiMAgBMB2JZwDO7ywYYA1t3W5xAdUS+xtsyqFUu43lCAAA/vNvt8eu7YHk8b7OG2rWsdZ9mA5JgT0zKrK8KEw2J2O3r582EtCrTtpQNyYz+MiAIvKFxovs/DkPxZseRwWm6GzbNtXcpYlH7sGPP+xmXxkKLv2MqsYNNKr1HFQYk9gktxzYuNgFzZRwkmjka81iV3HpkV0cvNQwe+AAAA==",
+    width: 1024,
+    height: 1536,
   },
   "short-arm": {
     src: img_short_arm_1_short_arm_1_hero_jpg_640,
-    viewerSrc: img_short_arm_1_short_arm_1_hero_webp_900,
-    viewerSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_900} 900w`,
-    avifSrcset: `${img_short_arm_1_short_arm_1_hero_avif_320} 320w, ${img_short_arm_1_short_arm_1_hero_avif_480} 480w, ${img_short_arm_1_short_arm_1_hero_avif_640} 640w, ${img_short_arm_1_short_arm_1_hero_avif_900} 900w`,
-    webpSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_900} 900w`,
-    fallbackSrcset: `${img_short_arm_1_short_arm_1_hero_jpg_320} 320w, ${img_short_arm_1_short_arm_1_hero_jpg_480} 480w, ${img_short_arm_1_short_arm_1_hero_jpg_640} 640w, ${img_short_arm_1_short_arm_1_hero_jpg_900} 900w`,
-    placeholder: "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADQBACdASoUACQAPu1ysVOppqSipWgBMB2JZwDTJYviE6z16hso7LvBmqvm0I2wAAD++qS7B+ZxWID7d7PlkDuk+P0aY2u/cS8iJCjEzO+zXmWf9PVomBNVnAvL+Fxr4CEdBs29YX0fe98Sc+BEzKz/Jp+eS7aA5mgpIwt6bMt+ITiWltsQhqcbNm6JW+EsVIALuqElawF4OdiIcdUIooifmrvsVHfSI7uWQAAA",
-    width: 900,
-    height: 1600,
+    viewerSrc: img_short_arm_1_short_arm_1_hero_webp_1600,
+    viewerSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_960} 960w, ${img_short_arm_1_short_arm_1_hero_webp_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_webp_1600} 1600w`,
+    avifSrcset: `${img_short_arm_1_short_arm_1_hero_avif_320} 320w, ${img_short_arm_1_short_arm_1_hero_avif_480} 480w, ${img_short_arm_1_short_arm_1_hero_avif_640} 640w, ${img_short_arm_1_short_arm_1_hero_avif_960} 960w, ${img_short_arm_1_short_arm_1_hero_avif_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_avif_1600} 1600w`,
+    webpSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_960} 960w, ${img_short_arm_1_short_arm_1_hero_webp_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_webp_1600} 1600w`,
+    fallbackSrcset: `${img_short_arm_1_short_arm_1_hero_jpg_320} 320w, ${img_short_arm_1_short_arm_1_hero_jpg_480} 480w, ${img_short_arm_1_short_arm_1_hero_jpg_640} 640w, ${img_short_arm_1_short_arm_1_hero_jpg_960} 960w, ${img_short_arm_1_short_arm_1_hero_jpg_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_jpg_1600} 1600w`,
+    placeholder: "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoUAAsAPu1iqk4ppaQiMAgBMB2JZwAD4ll/4CNANVCLAyEAAP7zgoEhZjZxpHnYRskk597Wf12ymGMI02Un4dNZnTh8UNWaM1NrBV2+iZaPyBM6fplyRQQqiuNgeLph5KhZvbihzT9AAA==",
+    width: 1600,
+    height: 900,
   },
   "channel": {
     src: img_channel_1_hero_jpg_640,
@@ -583,27 +586,27 @@ export const productGalleries: Record<string, ResponsiveImage[]> = {
   "3d": [
     {
       src: img_3d_1_3d_1_hero_jpg_640,
-      viewerSrc: img_3d_1_3d_1_hero_webp_1536,
-      viewerSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1280} 1280w, ${img_3d_1_3d_1_hero_webp_1536} 1536w`,
-      avifSrcset: `${img_3d_1_3d_1_hero_avif_320} 320w, ${img_3d_1_3d_1_hero_avif_480} 480w, ${img_3d_1_3d_1_hero_avif_640} 640w, ${img_3d_1_3d_1_hero_avif_960} 960w, ${img_3d_1_3d_1_hero_avif_1280} 1280w, ${img_3d_1_3d_1_hero_avif_1536} 1536w`,
-      webpSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1280} 1280w, ${img_3d_1_3d_1_hero_webp_1536} 1536w`,
-      fallbackSrcset: `${img_3d_1_3d_1_hero_jpg_320} 320w, ${img_3d_1_3d_1_hero_jpg_480} 480w, ${img_3d_1_3d_1_hero_jpg_640} 640w, ${img_3d_1_3d_1_hero_jpg_960} 960w, ${img_3d_1_3d_1_hero_jpg_1280} 1280w, ${img_3d_1_3d_1_hero_jpg_1536} 1536w`,
-      placeholder: "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JZwAATudpd8AfjGQEEAAA/vI0exH9fE+t27+9nTtZauon5u4l0esmSqQBZOyGUskhyS0Ut9a3j/WjFJmlpHP0t77sgFcDPeRW9p+yM+8I957sVzX9zYSt73R4pEcSKoAAAA==",
-      width: 1536,
-      height: 1024,
+      viewerSrc: img_3d_1_3d_1_hero_webp_1024,
+      viewerSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1024} 1024w`,
+      avifSrcset: `${img_3d_1_3d_1_hero_avif_320} 320w, ${img_3d_1_3d_1_hero_avif_480} 480w, ${img_3d_1_3d_1_hero_avif_640} 640w, ${img_3d_1_3d_1_hero_avif_960} 960w, ${img_3d_1_3d_1_hero_avif_1024} 1024w`,
+      webpSrcset: `${img_3d_1_3d_1_hero_webp_320} 320w, ${img_3d_1_3d_1_hero_webp_480} 480w, ${img_3d_1_3d_1_hero_webp_640} 640w, ${img_3d_1_3d_1_hero_webp_960} 960w, ${img_3d_1_3d_1_hero_webp_1024} 1024w`,
+      fallbackSrcset: `${img_3d_1_3d_1_hero_jpg_320} 320w, ${img_3d_1_3d_1_hero_jpg_480} 480w, ${img_3d_1_3d_1_hero_jpg_640} 640w, ${img_3d_1_3d_1_hero_jpg_960} 960w, ${img_3d_1_3d_1_hero_jpg_1024} 1024w`,
+      placeholder: "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBQCdASoUAB4APu1kqU2ppaQiMAgBMB2JZwDO7ywYYA1t3W5xAdUS+xtsyqFUu43lCAAA/vNvt8eu7YHk8b7OG2rWsdZ9mA5JgT0zKrK8KEw2J2O3r582EtCrTtpQNyYz+MiAIvKFxovs/DkPxZseRwWm6GzbNtXcpYlH7sGPP+xmXxkKLv2MqsYNNKr1HFQYk9gktxzYuNgFzZRwkmjka81iV3HpkV0cvNQwe+AAAA==",
+      width: 1024,
+      height: 1536,
     },
   ],
   "short-arm": [
     {
       src: img_short_arm_1_short_arm_1_hero_jpg_640,
-      viewerSrc: img_short_arm_1_short_arm_1_hero_webp_900,
-      viewerSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_900} 900w`,
-      avifSrcset: `${img_short_arm_1_short_arm_1_hero_avif_320} 320w, ${img_short_arm_1_short_arm_1_hero_avif_480} 480w, ${img_short_arm_1_short_arm_1_hero_avif_640} 640w, ${img_short_arm_1_short_arm_1_hero_avif_900} 900w`,
-      webpSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_900} 900w`,
-      fallbackSrcset: `${img_short_arm_1_short_arm_1_hero_jpg_320} 320w, ${img_short_arm_1_short_arm_1_hero_jpg_480} 480w, ${img_short_arm_1_short_arm_1_hero_jpg_640} 640w, ${img_short_arm_1_short_arm_1_hero_jpg_900} 900w`,
-      placeholder: "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADQBACdASoUACQAPu1ysVOppqSipWgBMB2JZwDTJYviE6z16hso7LvBmqvm0I2wAAD++qS7B+ZxWID7d7PlkDuk+P0aY2u/cS8iJCjEzO+zXmWf9PVomBNVnAvL+Fxr4CEdBs29YX0fe98Sc+BEzKz/Jp+eS7aA5mgpIwt6bMt+ITiWltsQhqcbNm6JW+EsVIALuqElawF4OdiIcdUIooifmrvsVHfSI7uWQAAA",
-      width: 900,
-      height: 1600,
+      viewerSrc: img_short_arm_1_short_arm_1_hero_webp_1600,
+      viewerSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_960} 960w, ${img_short_arm_1_short_arm_1_hero_webp_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_webp_1600} 1600w`,
+      avifSrcset: `${img_short_arm_1_short_arm_1_hero_avif_320} 320w, ${img_short_arm_1_short_arm_1_hero_avif_480} 480w, ${img_short_arm_1_short_arm_1_hero_avif_640} 640w, ${img_short_arm_1_short_arm_1_hero_avif_960} 960w, ${img_short_arm_1_short_arm_1_hero_avif_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_avif_1600} 1600w`,
+      webpSrcset: `${img_short_arm_1_short_arm_1_hero_webp_320} 320w, ${img_short_arm_1_short_arm_1_hero_webp_480} 480w, ${img_short_arm_1_short_arm_1_hero_webp_640} 640w, ${img_short_arm_1_short_arm_1_hero_webp_960} 960w, ${img_short_arm_1_short_arm_1_hero_webp_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_webp_1600} 1600w`,
+      fallbackSrcset: `${img_short_arm_1_short_arm_1_hero_jpg_320} 320w, ${img_short_arm_1_short_arm_1_hero_jpg_480} 480w, ${img_short_arm_1_short_arm_1_hero_jpg_640} 640w, ${img_short_arm_1_short_arm_1_hero_jpg_960} 960w, ${img_short_arm_1_short_arm_1_hero_jpg_1280} 1280w, ${img_short_arm_1_short_arm_1_hero_jpg_1600} 1600w`,
+      placeholder: "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoUAAsAPu1iqk4ppaQiMAgBMB2JZwAD4ll/4CNANVCLAyEAAP7zgoEhZjZxpHnYRskk597Wf12ymGMI02Un4dNZnTh8UNWaM1NrBV2+iZaPyBM6fplyRQQqiuNgeLph5KhZvbihzT9AAA==",
+      width: 1600,
+      height: 900,
     },
   ],
   "channel": [

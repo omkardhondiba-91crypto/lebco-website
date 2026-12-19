@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
+import { SocialLinks } from "@/components/site/SocialLinks";
 import { businessInfo, whatsappHref } from "@/data/products";
 
 const footerLinks = [
@@ -19,6 +20,10 @@ export function Footer() {
             {businessInfo.company}
           </Link>
           <p className="mt-3 text-sm leading-6 text-primary-foreground/80">{businessInfo.tagline}</p>
+          <div className="mt-5">
+            <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-primary-foreground/70">Follow Us</h2>
+            <SocialLinks className="border-primary-foreground/30 text-primary-foreground/85 hover:border-primary-foreground hover:text-primary-foreground focus-visible:ring-primary-foreground" />
+          </div>
         </div>
         <nav aria-label="Footer navigation">
           <h2 className="text-sm font-semibold uppercase tracking-wide text-primary-foreground/70">Links</h2>

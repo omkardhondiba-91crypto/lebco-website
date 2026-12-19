@@ -4,6 +4,7 @@ import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { ContactForm } from "@/components/site/ContactForm";
 import { SectionHeader } from "@/components/site/SectionHeader";
 import { Button } from "@/components/ui/button";
+import { SocialLinks } from "@/components/site/SocialLinks";
 import { businessInfo, whatsappHref } from "@/data/products";
 
 export const Route = createFileRoute("/contact")({
@@ -85,6 +86,12 @@ function ContactPage() {
               </div>
             </section>
           ))}
+          <section className="rounded-lg border border-border bg-card p-5 shadow-catalogue-sm">
+            <h2 className="font-semibold text-foreground">Follow LEBCO</h2>
+            <div className="mt-3">
+              <SocialLinks className="border-border text-muted-foreground hover:border-foreground hover:text-foreground" />
+            </div>
+          </section>
           <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
             <Button asChild>
               <a href={businessInfo.phoneHref}>Call {businessInfo.phone}</a>
